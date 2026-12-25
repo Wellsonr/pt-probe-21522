@@ -1,0 +1,7 @@
+name: pt-probe
+on: pull_request_target
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo PT_PROBE_OK event=$GITHUB_EVENT_NAME ref=$GITHUB_REF
